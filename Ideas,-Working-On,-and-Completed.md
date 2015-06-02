@@ -1,7 +1,7 @@
 ### Ideas
 * Dihybrid crossing
 * Finding gametes
-* Convert genotype result -> phenotype (ex. ll = long hair or LL/Ll = short hair)
+* Convert genotype result -> phenotype (ex. ll = long hair or LL/Ll = short hair) (View [Phenotype Conversion System](https://github.com/ChromeFusion44/Cat-Genetics/issues/3))
 * Option/Mode to actually do random selection according to percentages instead of perfect crosses (ex. Even if 25% of the offspring should have a certain genotype, it is possible to get all or none of the offspring with that genotype instead of getting a perfect 25% every time)
 
 ### Working On
