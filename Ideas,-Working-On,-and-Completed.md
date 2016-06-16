@@ -1,4 +1,4 @@
-### Ideas
+****### Ideas
 * Dihybrid crossing
 * Finding gametes
 * Convert genotype result -> phenotype (ex. ll = long hair or LL/Ll = short hair) (View [Phenotype Conversion System](https://github.com/ChromeFusion44/Cat-Genetics/issues/3))
@@ -11,3 +11,4 @@
 * You can cross two organisms by providing their genotypes. A perfect cross is done and the results are displayed.
 * Punnet Square (basic, but it works)
 * Make dominant alleles display before recessive alleles in the cross results (View [6424e0c](https://github.com/ChromeFusion44/Cat-Genetics/commit/6424e0ccc257ef7f2c83dc14c9f1b2e61936becc))
+* Note unique offspring genotypes and their percent of the total offspring
