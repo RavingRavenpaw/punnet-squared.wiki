@@ -1,4 +1,4 @@
-****### Ideas
+### Ideas
 * Dihybrid crossing
 * Finding gametes
 * Convert genotype result -> phenotype (ex. ll = long hair or LL/Ll = short hair) (View [Phenotype Conversion System](https://github.com/ChromeFusion44/Cat-Genetics/issues/3))
