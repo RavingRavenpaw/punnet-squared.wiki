@@ -1,3 +1,0 @@
-This is a small (in-progress) program that will process basic information regarding the genetics of cats. Currently, is does a punnet square from the provided genotypes (two alleles) from each parent cat.
-
-I'll be adding more things later...
