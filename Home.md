@@ -22,7 +22,7 @@ Basically, a punnet square aims to predict what how likely two parent organisms'
 |      | **B**    | **b**   |
 | ---- |:----:| ----:|
 | **B**   | BB | Bb |
-| **b**   | bb  | bb |
+| **b**   | Bb  | bb |
 
 Each parent can either pass down a "B" or a "b" allele in their gamete.
 
