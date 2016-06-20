@@ -1,3 +1,4 @@
+# About Punnet²
 Punnet², formerly known as cat-genetics, is a python program for doing 2x2 punnet squares and getting some basic information about the offspring's genotypes.
 
 What's a punnet square, you ask?
