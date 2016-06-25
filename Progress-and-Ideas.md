@@ -1,6 +1,7 @@
 ### Ideas/To-do
 * Option/Mode to actually do random selection according to percentages instead of perfect crosses (ex. Even if 25% of the offspring should have a certain genotype, it is possible to get all or none of the offspring with that genotype instead of getting a perfect 25% every time) See [Issue #4 - Percentage Based Crosses](https://github.com/RavingRavenpaw/punnet-squared/issues/4).
 * GUI
+* More in-depth statistics
 
 ### Working On
 * Crosses larger than 2x2
